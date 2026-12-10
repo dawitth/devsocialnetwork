@@ -1,7 +1,7 @@
 {
-"mongoURI":"mongodb+srv://dave123:dave123@addressbook-1l4ir.mongodb.net/test?retryWrites=true",
-"jwtSecret":"mysecrettoken",
-"githubClientId":"875f1a3a69846fc826bf",
-"githubSecret": "3565973473de8093f19e062e66d7dcdb6f1b79e4"
+"mongoURI":"mongodb+srv://<user>:<password>@cluster0.mongodb.net/<db>?retryWrites=true",
+"jwtSecret":"<your-jwt-secret>",
+"githubClientId":"<your-github-client-id>",
+"githubSecret": "<your-github-client-secret>"
 
 }
